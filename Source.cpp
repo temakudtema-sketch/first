@@ -171,6 +171,6 @@ int main() {
     officeCopier.showPower();  // Вызывается один экземпляр PoweredDevice
 
     cout << endl << "=== Завершение программы ===" << endl;
-
+    cout << "HELLOOOOOOOOOOOOOOOOOOOOOOOOOOOOOW";
     return 0;
 }
